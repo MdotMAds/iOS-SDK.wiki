@@ -12,7 +12,7 @@ The general process is:
 * [Create App Key](http://platform.mdotm.com/account/sites)
 
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_1.png)
-[](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_2_large.png)
+![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_2_large.png)
 
 * [Download from github](https://github.com/MdotMAds/iOS-SDK)
 * Add the SDK to your application, following the instructions below  to add an Interstitial to your application
@@ -216,7 +216,9 @@ The sample application on git hub will provide a working example of the MdotM SD
 
 ## Sample Interstitial Ad
 
-![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_01.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_02.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_03.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_04.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_05.PNG)
+![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_01.PNG http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_02.PNG)
+
+![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_02.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_03.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_04.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_05.PNG)
 
 ## Sample Rewarded Video Ad
 
