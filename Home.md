@@ -210,6 +210,11 @@ The sample application on git hub will provide a working example of the MdotM SD
 
 ## Add AppKey and Compile in xCode
 
+<section>
+    <img width="400" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/xcode/Use_the_appkey_in_Xcode.png">
+    <img width="400" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/xcode/Compile_the_app.png">
+</section>
+
 ![Use APPKEY in Xcode](http://cdn.mdotm.com/sdk/iOS_Sample_App/xcode/Use_the_appkey_in_Xcode.png)
 
 ![Compiling the App](http://cdn.mdotm.com/sdk/iOS_Sample_App/xcode/Compile_the_app.png)
