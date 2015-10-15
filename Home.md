@@ -219,7 +219,7 @@ The sample application on git hub will provide a working example of the MdotM SD
 <section>
     <img width="200" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_01.PNG">
     <img width="300" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_02.PNG">
-    <img width="300" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_03.PNG">
+    <img width="200" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_03.PNG">
 </section>
 
 
