@@ -204,11 +204,13 @@ e. To re-use the view to show different ads over time, call `unregisterView` bef
 
 The sample application on git hub will provide a working example of the MdotM SDKs for display and rewarded cases:
 
+## Add AppKey and Compile in xCode
+
 ![Use APPKEY in Xcode](http://cdn.mdotm.com/sdk/iOS_Sample_App/xcode/Use_the_appkey_in_Xcode.png)
 
 ![Compiling the App](http://cdn.mdotm.com/sdk/iOS_Sample_App/xcode/Compile_the_app.png)
 
-![](http://cdn.mdotm.com/sdk/iOS_Sample_App/)
+## Sample Interstitial Ad
 
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_01.PNG)
 
@@ -219,6 +221,8 @@ The sample application on git hub will provide a working example of the MdotM SD
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_04.PNG)
 
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_05.PNG)
+
+## Sample Rewarded Video Ad
 
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_01.PNG)
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_02.PNG)
