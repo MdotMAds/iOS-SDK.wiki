@@ -224,15 +224,15 @@ The sample application on git hub will provide a working example of the MdotM SD
 
 
 <section>
-    <img width="250" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_04.PNG">
-    <img width="250" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_05.PNG">
+    <img width="210" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_04.PNG">
+    <img width="210" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_05.PNG">
 </section>
 
 ## Sample Rewarded Video Ad
 <section>
-    <img width="300" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_01.PNG">
-    <img width="300" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_02.PNG">
-    <img width="300" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_03.PNG">
+    <img width="210" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_01.PNG">
+    <img width="210" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_02.PNG">
+    <img width="210" src="http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_03.PNG">
 </section>
 
 
