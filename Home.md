@@ -10,6 +10,10 @@ The MdotM iOS SDK enables high volume iOS publishers to earn high CPMs via highl
 The general process is:
 * [Sign up](http://platform.mdotm.com/page/register/publisher)
 * [Create App Key](http://platform.mdotm.com/account/sites)
+
+![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_1.png)
+![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_2.png)
+
 * [Download from github](https://github.com/MdotMAds/iOS-SDK)
 * Add the SDK to your application, following the instructions below  to add an Interstitial to your application
 * That's it!  If you have problems adding the SDK please email sdksupport@mdotm.com with questions
@@ -223,6 +227,8 @@ The sample application on git hub will provide a working example of the MdotM SD
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_05.PNG)
 
 ## Sample Rewarded Video Ad
+
+
 
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_01.PNG)
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Rewarded_Video_02.PNG)
