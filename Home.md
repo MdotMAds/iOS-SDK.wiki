@@ -216,7 +216,7 @@ The sample application on git hub will provide a working example of the MdotM SD
 
 ## Sample Interstitial Ad
 
-![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_01.PNG http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_02.PNG)
+![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_01.PNG , http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_02.PNG)
 
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_02.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_03.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_04.PNG)![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Interstitial_Ad_05.PNG)
 
