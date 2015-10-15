@@ -12,7 +12,7 @@ The general process is:
 * [Create App Key](http://platform.mdotm.com/account/sites)
 
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_1.png)
-![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_2.png)
+![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_2_large.png)
 
 * [Download from github](https://github.com/MdotMAds/iOS-SDK)
 * Add the SDK to your application, following the instructions below  to add an Interstitial to your application
