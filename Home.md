@@ -2,9 +2,9 @@
 
 The MdotM iOS SDK enables high volume iOS publishers to earn high CPMs via highly engaging display interstitials, video ads and rewarded video.   Banner formats have been deprecated as of version 3.6 along with framed and styled ads.
 
-- Current MdotM SDK Version: 3.6.0 (October 9, 2015 Release)
+- Current MdotM SDK Version: 3.6.1 (October 18, 2015 Release)
 - iOS Version Support: 6.0+
-- Supported formats: Display Interstitials, Video Ads, Rewarded Video Ads
+- Supported formats: Display Interstitials, Video Ads, Rewarded Video Ads, Native Ads
 - Supported Setups: Standalone SDK, Google Admob, Twitter Mopub, Yahoo Flurry, Unity, PhoneGap, ANE
 
 The general process is:
@@ -24,14 +24,17 @@ The following are the list of files that are part of MdotM SDK 3:
 
 - MdotMInterstitial.h
 - MdotMInterstitialDelegate.h
-- MdotMRequestParameters.h 
+- MdotMRequestParameters.h
+- MdotMNativeAd.h
+- MdotMNativeDelegate.h
+- MdotMNativeView.h
 - libMdotMSDK3.a
 
 To add the SDK to your project:
 
 - Drag and drop all four MdotM SDK files into the project, making sure the “copy items to destination group’s folder” is selected.
 - Select the target name in Add to Targets section.
-- Import the following header files, inside the class where the Banner Ad View has to be displayed.
+- Import the following header files, inside the class where the Interstitial Ad View has to be displayed.
     "MdotMInterstitial.h"
     "MdotMInterstitialDelegate.h" 
     "MdotMRequestParameters.h"
@@ -135,7 +138,7 @@ MdotM's Native Ad SDK enables high volume publishers to maximize user experience
 
 Key Steps:
 
-a. Import the `MdotMNativeView.h` header file
+a. Import the `MdotMNativeView.h` & `MdotMNativeDelegate.h` header file
 
 b. Create the `MdotMNativeView`
 
@@ -157,9 +160,9 @@ requestParameters object.
 
     [nativeView loadNativeAd:requestParameters];                                                                                  
 
-d. Now implement the key delegate functions that is invoked when an ad has loaded:
+d. Now implement the key delegate functions that is invoked when list of native ads are loaded:
 
-    - (void) onReceiveNativeAd:(MdotMNativeAd *)nativeAd;                                                                        
+    - (void) onReceiveNativeAd:(NSArray*)nativeAdArray;                                                                        
 
 and when an ad fails to load:
 
@@ -168,8 +171,9 @@ and when an ad fails to load:
 When a native ad loads, it is ready to be shown in your app.  This can be done
 in the first delegate method as follows:
 
-    - (void) onReceiveNativeAd:(MdotMNativeAd *)nativeAd
+    - (void) onReceiveNativeAd:(NSArray*)nativeAdArray   
     {
+       MdotMNativeAd *nativeAd = [nativeAdArray objectAtIndex:requiredIndexNumber];
        NSString *title = nativeAd.title;  // 25 chars
        NSString *body = nativeAd.body;  // 100 chars
        MdotMAdImage *coverImage = nativeAd.coverImage; // 1200x627 
@@ -185,7 +189,7 @@ in the first delegate method as follows:
        // Add the ad to the view hirarchy
        [self.view addSubview:nativeAdView];                                                                                        
        // Register the native ad view and its view controller with the native ad instance
-       [nativeAd registerView:nativeAdView withViewController:self];                                                               
+       [self.nativeView registerView:nativeAdView withNativeID:nativeAd.nativeID withViewController:self];
     }
 
 The follow `MdotMNativeAd` properties will always have values:
@@ -202,7 +206,7 @@ Note that the view controller that is passed must take the full screen of the de
 
 e. To re-use the view to show different ads over time, call `unregisterView` before registering the same view with a different instance of MdotMNativeAd.
 
-    [nativeAd unregisterView:nativeAdView];                                                                                     
+    [self.nativeView unregisterView:nativeAdView];                                                                                     
 
 ## Sample Application
 
