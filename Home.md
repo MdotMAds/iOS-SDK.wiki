@@ -2,7 +2,7 @@
 
 The MdotM iOS SDK enables high volume iOS publishers to earn high CPMs via highly engaging display interstitials, video ads and rewarded video.   Banner formats have been deprecated as of version 3.6 along with framed and styled ads.
 
-- Current MdotM SDK Version: 3.6.1 (October 18, 2015 Release)
+- Current MdotM SDK Version: 3.6.2 (October 18, 2015 Release)
 - iOS Version Support: 6.0+
 - Supported formats: Display Interstitials, Video Ads, Rewarded Video Ads, Native Ads
 - Supported Setups: Standalone SDK, Google Admob, Twitter Mopub, Yahoo Flurry, Unity, PhoneGap, ANE
