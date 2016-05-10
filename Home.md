@@ -1,26 +1,26 @@
 # Overview
 
-The MdotM iOS SDK enables high volume iOS publishers to earn high CPMs via highly engaging display interstitials, video ads and rewarded video.   Banner formats have been deprecated as of version 3.6 along with framed and styled ads.
+The CrossChannel iOS SDK enables high volume iOS publishers to earn high CPMs via highly engaging display interstitials, video ads and rewarded video.   Banner formats have been deprecated as of version 3.6 along with framed and styled ads.
 
-- Current MdotM SDK Version: 3.6.2 (October 18, 2015 Release)
+- Current CrossChannel SDK Version: 3.6.2 (October 18, 2015 Release)
 - iOS Version Support: 6.0+
 - Supported formats: Display Interstitials, Video Ads, Rewarded Video Ads, Native Ads
 - Supported Setups: Standalone SDK, Google Admob, Twitter Mopub, Yahoo Flurry, Unity, PhoneGap, ANE
 
 The general process is:
-* [Sign up](http://platform.mdotm.com/page/register/publisher)
-* [Create App Key](http://platform.mdotm.com/account/sites)
+* [Sign up](http://platform.CrossChannel.com/page/register/publisher)
+* [Create App Key](http://platform.CrossChannel.com/account/sites)
 
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_1.png)
 ![](http://cdn.mdotm.com/sdk/iOS_Sample_App/Add_an_appkey_2_large.png)
 
 * [Download from github](https://github.com/MdotMAds/iOS-SDK)
 * Add the SDK to your application, following the instructions below  to add an Interstitial to your application
-* That's it!  If you have problems adding the SDK please email sdksupport@mdotm.com with questions
+* That's it!  If you have problems adding the SDK please email sdksupport@CrossChannel.com with questions
 
 # How to Add the iOS SDK to your iOS Application
 
-The following are the list of files that are part of MdotM SDK 3:
+The following are the list of files that are part of CrossChannel SDK 3:
 
 - MdotMInterstitial.h
 - MdotMInterstitialDelegate.h
@@ -32,7 +32,7 @@ The following are the list of files that are part of MdotM SDK 3:
 
 To add the SDK to your project:
 
-- Drag and drop all four MdotM SDK files into the project, making sure the “copy items to destination group’s folder” is selected.
+- Drag and drop all four CrossChannel SDK files into the project, making sure the “copy items to destination group’s folder” is selected.
 - Select the target name in Add to Targets section.
 - Import the following header files, inside the class where the Interstitial Ad View has to be displayed.
     "MdotMInterstitial.h"
@@ -109,7 +109,7 @@ via
 
     [intlView loadRewardedVideo:request reward:rewardItem]
 
-which will attempt to fetch the rewarded video from MdotM.  For displaying the rewarded video, call `showInterstitial` in the delegate function `onReceiveInterstitialAd` and pass the current view controller object as parameter, and a parameter for animation:
+which will attempt to fetch the rewarded video from CrossChannel.  For displaying the rewarded video, call `showInterstitial` in the delegate function `onReceiveInterstitialAd` and pass the current view controller object as parameter, and a parameter for animation:
 
     - (void) onReceiveInterstitialAd 
     {
@@ -134,7 +134,7 @@ The additional `reward` parameter should be used in applications where multiple 
 
 ## Native Ads
 
-MdotM's Native Ad SDK enables high volume publishers to maximize user experience and monetization performance.
+CrossChannel's Native Ad SDK enables high volume publishers to maximize user experience and monetization performance.
 
 Key Steps:
 
@@ -210,7 +210,7 @@ e. To re-use the view to show different ads over time, call `unregisterView` bef
 
 ## Sample Application
 
-The sample application on git hub will provide a working example of the MdotM SDKs for display and rewarded cases:
+The sample application on git hub will provide a working example of the CrossChannel SDKs for display and rewarded cases:
 
 ## Add AppKey and Compile in xCode
 
@@ -265,4 +265,4 @@ When releasing your application, be sure to return back to:
     requestParameters.test = @"0";
 
 # Support 
-Email sdksupport@mdotm.com for assistance - we are happy to help!
+Email sdksupport@CrossChannel.com for assistance - we are happy to help!
